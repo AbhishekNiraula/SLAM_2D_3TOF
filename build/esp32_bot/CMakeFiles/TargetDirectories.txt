@@ -1,0 +1,9 @@
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/uninstall.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/esp32_bot_uninstall.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/test.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/edit_cache.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/rebuild_cache.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/list_install_components.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/install.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/install/local.dir
+/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot/CMakeFiles/install/strip.dir

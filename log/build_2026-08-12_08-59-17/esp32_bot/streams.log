@@ -1,0 +1,57 @@
+[0.011s] Invoking command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/esp32_bot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot
+[0.073s] -- The C compiler identification is GNU 13.3.0
+[0.126s] -- The CXX compiler identification is GNU 13.3.0
+[0.139s] -- Detecting C compiler ABI info
+[0.210s] -- Detecting C compiler ABI info - done
+[0.218s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.218s] -- Detecting C compile features
+[0.219s] -- Detecting C compile features - done
+[0.226s] -- Detecting CXX compiler ABI info
+[0.306s] -- Detecting CXX compiler ABI info - done
+[0.314s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.314s] -- Detecting CXX compile features
+[0.315s] -- Detecting CXX compile features - done
+[0.325s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.442s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.521s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.551s] -- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.634s] -- Configuring done (0.6s)
+[0.637s] -- Generating done (0.0s)
+[0.639s] -- Build files have been written to: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot
+[0.643s] Invoked command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/esp32_bot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot
+[0.644s] Invoking command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot -- -j8 -l8
+[0.674s] Invoked command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot -- -j8 -l8
+[0.683s] Invoking command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot
+[0.689s] -- Install configuration: ""
+[0.689s] -- Execute custom install script
+[0.690s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/urdf/esp32_bot.urdf
+[0.697s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/urdf/esp32_bot1.urdf
+[0.706s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/urdf/temp.file
+[0.714s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/launch/__pycache__/display.launch.cpython-312.pyc
+[0.721s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/launch/display.launch.py
+[0.728s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/rviz/esp32_bot.rviz
+[0.735s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/base_link.stl
+[0.743s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/front_caster_wheel_1.stl
+[0.750s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/laser_1.stl
+[0.757s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/laser_l_1.stl
+[0.764s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/laser_r_1.stl
+[0.771s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/left_Wheel_1.stl
+[0.779s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/rear_caster_wheel_1.stl
+[0.786s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/meshes/right_wheel_1.stl
+[0.794s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/ament_index/resource_index/package_run_dependencies/esp32_bot
+[0.801s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/ament_index/resource_index/parent_prefix_path/esp32_bot
+[0.810s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/environment/ament_prefix_path.sh
+[0.817s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/environment/ament_prefix_path.dsv
+[0.824s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/environment/path.sh
+[0.832s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/environment/path.dsv
+[0.839s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/local_setup.bash
+[0.846s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/local_setup.sh
+[0.853s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/local_setup.zsh
+[0.860s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/local_setup.dsv
+[0.867s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/package.dsv
+[0.875s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/ament_index/resource_index/packages/esp32_bot
+[0.882s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/cmake/esp32_botConfig.cmake
+[0.889s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/cmake/esp32_botConfig-version.cmake
+[0.897s] -- Symlinking: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/share/esp32_bot/package.xml
+[0.905s] -- Installing: /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/install/esp32_bot/lib/esp32_bot/tf_relay
+[0.908s] Invoked command in '/home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/abhiniraula/Documents/Electronics Engineering/Sixth Semester/Minor Project/Minor Project Code/SLAM_BOT_FINAL/build/esp32_bot
