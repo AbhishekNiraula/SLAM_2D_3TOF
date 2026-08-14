@@ -6,7 +6,7 @@
 #include <math.h>
 
 #define WHEEL_RADIUS_M 0.02f  // metres
-#define WHEEL_BASE_M 0.11f	  // metres (centre-to-centre, matches actual bot)
+#define WHEEL_BASE_M 0.135f	  // metres (centre-to-centre, matches actual bot)
 #define ENCODER_CPR 358		  // ppr × gear_ratio × quadrature
 							  // e.g.= 7 PPR × 4 × 30
 #define MAX_WHEEL_RAD_S 10.0f // rad/s — tune to your motor
